@@ -1,0 +1,2 @@
+# AutomaticWithAzure
+Automações utilizando azure
